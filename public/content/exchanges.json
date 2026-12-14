@@ -1,0 +1,179 @@
+[
+  {
+    "id": "x-1.2-001",
+    "unit": "1.2",
+    "situation": "Someone greets you.",
+    "prompt_id": "s-1.2-001",
+    "reply_ids": [
+      "s-1.2-001",
+      "s-1.2-003"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.2-002",
+    "unit": "1.2",
+    "situation": "One person greets you formally.",
+    "prompt_id": "s-1.2-004",
+    "reply_ids": [
+      "s-1.2-004",
+      "s-1.2-001"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.2-003",
+    "unit": "1.2",
+    "situation": "Someone says good morning.",
+    "prompt_id": "s-1.2-007",
+    "reply_ids": [
+      "s-1.2-007",
+      "s-1.2-008"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.2-004",
+    "unit": "1.2",
+    "situation": "You are leaving. Your host says goodbye.",
+    "prompt_id": "s-1.2-011",
+    "reply_ids": [
+      "s-1.2-012"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.2-005",
+    "unit": "1.2",
+    "situation": "Your visitor is leaving and says goodbye.",
+    "prompt_id": "s-1.2-012",
+    "reply_ids": [
+      "s-1.2-011"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.2-006",
+    "unit": "1.2",
+    "situation": "A friend says they'll see you again.",
+    "prompt_id": "s-1.2-013",
+    "reply_ids": [
+      "s-1.2-013",
+      "s-1.2-016"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.3-001",
+    "unit": "1.3",
+    "situation": "You are Hēmi. Someone asks your name.",
+    "prompt_id": "s-1.3-001",
+    "reply_ids": [
+      "s-1.3-002",
+      "s-1.3-013"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.3-002",
+    "unit": "1.3",
+    "situation": "You are Aroha. Someone asks who you are.",
+    "prompt_id": "s-1.3-005",
+    "reply_ids": [
+      "s-1.3-006",
+      "s-1.3-004"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.3-003",
+    "unit": "1.3",
+    "situation": "Someone points at Rewi and asks who he is.",
+    "prompt_id": "s-1.3-008",
+    "reply_ids": [
+      "s-1.3-009"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.3-004",
+    "unit": "1.3",
+    "situation": "Someone asks what Mere's name is.",
+    "prompt_id": "s-1.3-011",
+    "reply_ids": [
+      "s-1.3-012"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.3-005",
+    "unit": "1.3",
+    "situation": "You are Tama. Aroha introduces herself to you.",
+    "prompt_id": "s-1.3-014",
+    "reply_ids": [
+      "s-1.3-007"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.4-001",
+    "unit": "1.4",
+    "situation": "You're from Auckland. Someone asks where you're from.",
+    "prompt_id": "s-1.4-001",
+    "reply_ids": [
+      "s-1.4-002"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.4-002",
+    "unit": "1.4",
+    "situation": "Mere is from Hamilton. Someone asks where she's from.",
+    "prompt_id": "s-1.4-008",
+    "reply_ids": [
+      "s-1.4-009"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.5-001",
+    "unit": "1.5",
+    "situation": "You're five. Someone asks your age.",
+    "prompt_id": "s-1.5-006",
+    "reply_ids": [
+      "s-1.5-007"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.5-002",
+    "unit": "1.5",
+    "situation": "You have two dogs. Someone asks how many.",
+    "prompt_id": "s-1.5-004",
+    "reply_ids": [
+      "s-1.5-005"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.6-001",
+    "unit": "1.6",
+    "situation": "You're doing well. Someone asks how you are.",
+    "prompt_id": "s-1.6-001",
+    "reply_ids": [
+      "s-1.6-002",
+      "s-1.6-003"
+    ],
+    "status": "reviewed"
+  },
+  {
+    "id": "x-1.6-002",
+    "unit": "1.6",
+    "situation": "Your friend is sad. Someone asks how she is.",
+    "prompt_id": "s-1.6-010",
+    "reply_ids": [
+      "s-1.6-008"
+    ],
+    "status": "reviewed"
+  }
+]

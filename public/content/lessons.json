@@ -1,0 +1,408 @@
+[
+  {
+    "id": "1.1.1",
+    "unit": "1.1",
+    "focus": "Short vowels: a e i o u",
+    "new_items": [
+      "k-kai",
+      "k-kete",
+      "k-ika",
+      "k-ora",
+      "k-utu"
+    ]
+  },
+  {
+    "id": "1.1.2",
+    "unit": "1.1",
+    "focus": "Long vowels: ā ē ī ō ū",
+    "new_items": [
+      "k-papa-long",
+      "k-keke-long",
+      "k-ti",
+      "k-korero",
+      "k-kumara"
+    ]
+  },
+  {
+    "id": "1.1.3",
+    "unit": "1.1",
+    "focus": "Consonants: h k m n p t",
+    "new_items": [
+      "k-hoa",
+      "k-maunga",
+      "k-nui",
+      "k-pai",
+      "k-tahi"
+    ]
+  },
+  {
+    "id": "1.1.4",
+    "unit": "1.1",
+    "focus": "Consonants: r w ng wh",
+    "new_items": [
+      "k-rua",
+      "k-wai-water",
+      "k-nga",
+      "k-whare"
+    ]
+  },
+  {
+    "id": "1.1.5",
+    "unit": "1.1",
+    "focus": "Vowel pairs: ai ao au oe ou",
+    "new_items": [
+      "k-aotearoa",
+      "k-au",
+      "k-koe",
+      "k-koutou"
+    ]
+  },
+  {
+    "id": "1.1.6",
+    "unit": "1.1",
+    "focus": "Long or short?",
+    "new_items": [
+      "mp-1",
+      "mp-2",
+      "mp-3",
+      "mp-4",
+      "mp-5",
+      "mp-6",
+      "k-wahine",
+      "k-tangata"
+    ]
+  },
+  {
+    "id": "1.2.1",
+    "unit": "1.2",
+    "focus": "Kia ora",
+    "new_items": [
+      "s-1.2-001",
+      "s-1.2-002",
+      "s-1.2-003"
+    ]
+  },
+  {
+    "id": "1.2.2",
+    "unit": "1.2",
+    "focus": "Greeting one, two or many",
+    "new_items": [
+      "s-1.2-004",
+      "s-1.2-005",
+      "s-1.2-006",
+      "k-korua"
+    ]
+  },
+  {
+    "id": "1.2.3",
+    "unit": "1.2",
+    "focus": "Morning and night",
+    "new_items": [
+      "s-1.2-007",
+      "s-1.2-008",
+      "s-1.2-009",
+      "k-ata",
+      "k-po",
+      "k-marie"
+    ]
+  },
+  {
+    "id": "1.2.4",
+    "unit": "1.2",
+    "focus": "Welcome",
+    "new_items": [
+      "s-1.2-010"
+    ]
+  },
+  {
+    "id": "1.2.5",
+    "unit": "1.2",
+    "focus": "Leaving and staying",
+    "new_items": [
+      "s-1.2-011",
+      "s-1.2-012",
+      "k-haere",
+      "k-noho"
+    ]
+  },
+  {
+    "id": "1.2.6",
+    "unit": "1.2",
+    "focus": "See you again",
+    "new_items": [
+      "s-1.2-013",
+      "s-1.2-014",
+      "s-1.2-015",
+      "s-1.2-016",
+      "k-kite",
+      "k-ano",
+      "k-wa"
+    ]
+  },
+  {
+    "id": "1.3.1",
+    "unit": "1.3",
+    "focus": "Asking a name",
+    "new_items": [
+      "s-1.3-001",
+      "s-1.3-002",
+      "k-ko",
+      "k-wai-who",
+      "k-to",
+      "k-toku",
+      "k-ingoa"
+    ]
+  },
+  {
+    "id": "1.3.2",
+    "unit": "1.3",
+    "focus": "Giving your name",
+    "new_items": [
+      "s-1.3-003",
+      "s-1.3-004"
+    ]
+  },
+  {
+    "id": "1.3.3",
+    "unit": "1.3",
+    "focus": "Who are you?",
+    "new_items": [
+      "s-1.3-005",
+      "s-1.3-006",
+      "s-1.3-007",
+      "k-ahau"
+    ]
+  },
+  {
+    "id": "1.3.4",
+    "unit": "1.3",
+    "focus": "Who is he or she?",
+    "new_items": [
+      "s-1.3-008",
+      "s-1.3-009",
+      "s-1.3-010",
+      "k-ia"
+    ]
+  },
+  {
+    "id": "1.3.5",
+    "unit": "1.3",
+    "focus": "His or her name",
+    "new_items": [
+      "s-1.3-011",
+      "s-1.3-012",
+      "k-tona"
+    ]
+  },
+  {
+    "id": "1.3.6",
+    "unit": "1.3",
+    "focus": "Putting it together",
+    "new_items": [
+      "s-1.3-013",
+      "s-1.3-014"
+    ]
+  },
+  {
+    "id": "1.4.1",
+    "unit": "1.4",
+    "focus": "Where are you from?",
+    "new_items": [
+      "s-1.4-001",
+      "s-1.4-002",
+      "k-no",
+      "k-hea",
+      "k-tamaki-makaurau"
+    ]
+  },
+  {
+    "id": "1.4.2",
+    "unit": "1.4",
+    "focus": "Cities",
+    "new_items": [
+      "s-1.4-003",
+      "s-1.4-004",
+      "s-1.4-005",
+      "k-te-whanganui-a-tara",
+      "k-otautahi",
+      "k-kirikiriroa"
+    ]
+  },
+  {
+    "id": "1.4.3",
+    "unit": "1.4",
+    "focus": "Where is he or she from?",
+    "new_items": [
+      "s-1.4-006",
+      "s-1.4-007"
+    ]
+  },
+  {
+    "id": "1.4.4",
+    "unit": "1.4",
+    "focus": "Using names",
+    "new_items": [
+      "s-1.4-008",
+      "s-1.4-009",
+      "s-1.4-010",
+      "k-a-personal"
+    ]
+  },
+  {
+    "id": "1.4.5",
+    "unit": "1.4",
+    "focus": "Countries",
+    "new_items": [
+      "s-1.4-011",
+      "s-1.4-012",
+      "s-1.4-013",
+      "k-amerika",
+      "k-ingarangi"
+    ]
+  },
+  {
+    "id": "1.4.6",
+    "unit": "1.4",
+    "focus": "Putting it together",
+    "new_items": [
+      "s-1.4-014"
+    ]
+  },
+  {
+    "id": "1.5.1",
+    "unit": "1.5",
+    "focus": "Counting one to five",
+    "new_items": [
+      "k-tahi",
+      "k-rua",
+      "k-toru",
+      "k-wha",
+      "k-rima"
+    ]
+  },
+  {
+    "id": "1.5.2",
+    "unit": "1.5",
+    "focus": "Counting six to ten",
+    "new_items": [
+      "k-ono",
+      "k-whitu",
+      "k-waru",
+      "k-iwa",
+      "k-tekau"
+    ]
+  },
+  {
+    "id": "1.5.3",
+    "unit": "1.5",
+    "focus": "How many?",
+    "new_items": [
+      "s-1.5-001",
+      "s-1.5-002",
+      "s-1.5-003",
+      "s-1.5-004",
+      "s-1.5-005",
+      "k-hia",
+      "k-kotahi",
+      "k-kuri"
+    ]
+  },
+  {
+    "id": "1.5.4",
+    "unit": "1.5",
+    "focus": "Eleven to a hundred",
+    "new_items": [
+      "k-ma",
+      "k-tekau-ma-tahi",
+      "k-rua-tekau",
+      "k-rua-tekau-ma-rima",
+      "k-rau",
+      "k-kotahi-rau"
+    ]
+  },
+  {
+    "id": "1.5.5",
+    "unit": "1.5",
+    "focus": "How old are you?",
+    "new_items": [
+      "s-1.5-006",
+      "s-1.5-007",
+      "s-1.5-008",
+      "k-tau",
+      "k-oku"
+    ]
+  },
+  {
+    "id": "1.5.6",
+    "unit": "1.5",
+    "focus": "How old is he or she?",
+    "new_items": [
+      "s-1.5-009",
+      "s-1.5-010",
+      "k-ona"
+    ]
+  },
+  {
+    "id": "1.6.1",
+    "unit": "1.6",
+    "focus": "How are you?",
+    "new_items": [
+      "s-1.6-001",
+      "s-1.6-002",
+      "s-1.6-003",
+      "k-pehea",
+      "k-tino"
+    ]
+  },
+  {
+    "id": "1.6.2",
+    "unit": "1.6",
+    "focus": "Tired, hungry, thirsty",
+    "new_items": [
+      "s-1.6-004",
+      "s-1.6-005",
+      "s-1.6-006",
+      "k-ngenge",
+      "k-hiakai",
+      "k-hiainu"
+    ]
+  },
+  {
+    "id": "1.6.3",
+    "unit": "1.6",
+    "focus": "Happy, sad, angry",
+    "new_items": [
+      "s-1.6-007",
+      "s-1.6-008",
+      "s-1.6-009",
+      "k-harikoa",
+      "k-pouri",
+      "k-riri"
+    ]
+  },
+  {
+    "id": "1.6.4",
+    "unit": "1.6",
+    "focus": "Asking about someone else",
+    "new_items": [
+      "s-1.6-010"
+    ]
+  },
+  {
+    "id": "1.6.5",
+    "unit": "1.6",
+    "focus": "Two and many",
+    "new_items": [
+      "s-1.6-011",
+      "s-1.6-012"
+    ]
+  },
+  {
+    "id": "1.6.6",
+    "unit": "1.6",
+    "focus": "Putting it together",
+    "new_items": [
+      "s-1.6-013"
+    ]
+  }
+]

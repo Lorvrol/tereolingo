@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mp-1",
+    "unit": "1.1",
+    "short": {
+      "id": "mp-1-short",
+      "maori": "kaka",
+      "english": "dress, garment",
+      "audio": "audio/mp-1-short.mp3",
+      "say_as": null
+    },
+    "long": {
+      "id": "mp-1-long",
+      "maori": "kākā",
+      "english": "native forest parrot",
+      "audio": "audio/mp-1-long.mp3",
+      "say_as": null
+    },
+    "status": "reviewed",
+    "audio_ok": false
+  },
+  {
+    "id": "mp-2",
+    "unit": "1.1",
+    "short": {
+      "id": "mp-2-short",
+      "maori": "keke",
+      "english": "cake",
+      "audio": "audio/mp-2-short.mp3",
+      "say_as": null
+    },
+    "long": {
+      "id": "mp-2-long",
+      "maori": "kēkē",
+      "english": "armpit",
+      "audio": "audio/mp-2-long.mp3",
+      "say_as": null
+    },
+    "status": "reviewed",
+    "audio_ok": false
+  },
+  {
+    "id": "mp-3",
+    "unit": "1.1",
+    "short": {
+      "id": "mp-3-short",
+      "maori": "wahine",
+      "english": "woman",
+      "audio": "audio/mp-3-short.mp3",
+      "say_as": null
+    },
+    "long": {
+      "id": "mp-3-long",
+      "maori": "wāhine",
+      "english": "women",
+      "audio": "audio/mp-3-long.mp3",
+      "say_as": null
+    },
+    "status": "reviewed",
+    "audio_ok": false
+  },
+  {
+    "id": "mp-4",
+    "unit": "1.1",
+    "short": {
+      "id": "mp-4-short",
+      "maori": "tangata",
+      "english": "person",
+      "audio": "audio/mp-4-short.mp3",
+      "say_as": null
+    },
+    "long": {
+      "id": "mp-4-long",
+      "maori": "tāngata",
+      "english": "people",
+      "audio": "audio/mp-4-long.mp3",
+      "say_as": null
+    },
+    "status": "reviewed",
+    "audio_ok": false
+  },
+  {
+    "id": "mp-5",
+    "unit": "1.1",
+    "short": {
+      "id": "mp-5-short",
+      "maori": "papa",
+      "english": "board, flat surface",
+      "audio": "audio/mp-5-short.mp3",
+      "say_as": null
+    },
+    "long": {
+      "id": "mp-5-long",
+      "maori": "pāpā",
+      "english": "dad, father",
+      "audio": "audio/mp-5-long.mp3",
+      "say_as": null
+    },
+    "status": "reviewed",
+    "audio_ok": false
+  },
+  {
+    "id": "mp-6",
+    "unit": "1.1",
+    "short": {
+      "id": "mp-6-short",
+      "maori": "mana",
+      "english": "authority, prestige",
+      "audio": "audio/mp-6-short.mp3",
+      "say_as": null
+    },
+    "long": {
+      "id": "mp-6-long",
+      "maori": "māna",
+      "english": "for him or her",
+      "audio": "audio/mp-6-long.mp3",
+      "say_as": null
+    },
+    "status": "reviewed",
+    "audio_ok": false
+  }
+]

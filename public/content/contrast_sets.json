@@ -1,0 +1,179 @@
+[
+  {
+    "id": "greet-number",
+    "members": [
+      [
+        "koe"
+      ],
+      [
+        "kōrua"
+      ],
+      [
+        "koutou"
+      ]
+    ],
+    "tests": "One, two, or three or more people",
+    "source": null
+  },
+  {
+    "id": "farewell-who",
+    "members": [
+      [
+        "Haere rā"
+      ],
+      [
+        "E noho rā"
+      ]
+    ],
+    "tests": "Who is leaving and who is staying",
+    "source": null
+  },
+  {
+    "id": "greet-time",
+    "members": [
+      [
+        "Mōrena"
+      ],
+      [
+        "Ata mārie"
+      ],
+      [
+        "Pō mārie"
+      ]
+    ],
+    "tests": "Morning or night",
+    "source": null
+  },
+  {
+    "id": "pronoun-sg",
+    "members": [
+      [
+        "ahau",
+        "au"
+      ],
+      [
+        "koe"
+      ],
+      [
+        "ia"
+      ]
+    ],
+    "tests": "I, you, he or she",
+    "source": null
+  },
+  {
+    "id": "possessive-sg",
+    "members": [
+      [
+        "tōku"
+      ],
+      [
+        "tō"
+      ],
+      [
+        "tōna"
+      ]
+    ],
+    "tests": "My, your, his or her",
+    "source": null
+  },
+  {
+    "id": "minimal-pairs",
+    "members": [],
+    "tests": "Short or long vowel",
+    "source": "minimal_pairs"
+  },
+  {
+    "id": "place-names",
+    "members": [
+      [
+        "Tāmaki Makaurau"
+      ],
+      [
+        "Te Whanganui-a-Tara"
+      ],
+      [
+        "Ōtautahi"
+      ],
+      [
+        "Kirikiriroa"
+      ],
+      [
+        "Aotearoa"
+      ],
+      [
+        "Amerika"
+      ],
+      [
+        "Ingarangi"
+      ]
+    ],
+    "tests": "Which place",
+    "source": null
+  },
+  {
+    "id": "numbers",
+    "members": [
+      [
+        "tahi"
+      ],
+      [
+        "rua"
+      ],
+      [
+        "toru"
+      ],
+      [
+        "whā"
+      ],
+      [
+        "rima"
+      ],
+      [
+        "ono"
+      ],
+      [
+        "whitu"
+      ],
+      [
+        "waru"
+      ],
+      [
+        "iwa"
+      ],
+      [
+        "tekau"
+      ]
+    ],
+    "tests": "Which number",
+    "source": null
+  },
+  {
+    "id": "feelings",
+    "members": [
+      [
+        "pai"
+      ],
+      [
+        "ngenge"
+      ],
+      [
+        "hiakai"
+      ],
+      [
+        "hiainu"
+      ],
+      [
+        "harikoa"
+      ],
+      [
+        "pōuri"
+      ],
+      [
+        "riri"
+      ]
+    ],
+    "tests": "Which state or feeling",
+    "source": null
+  }
+]

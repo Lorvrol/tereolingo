@@ -1,0 +1,1940 @@
+[
+  {
+    "id": "s-1.2-001",
+    "unit": "1.2",
+    "lesson": "1.2.1",
+    "maori": "Kia ora.",
+    "english": "Hello.",
+    "pattern": "greet",
+    "kupu": [
+      "kia ora"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hi.",
+      "Thank you.",
+      "Thanks."
+    ],
+    "chunks": [
+      "kia ora"
+    ],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.2-001.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Also means thank you. Literally 'be well'."
+  },
+  {
+    "id": "s-1.2-002",
+    "unit": "1.2",
+    "lesson": "1.2.1",
+    "maori": "Kia ora koutou.",
+    "english": "Hello, everyone.",
+    "pattern": "greet-number",
+    "kupu": [
+      "kia ora",
+      "koutou"
+    ],
+    "gaps": [
+      "koutou"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hi, everyone.",
+      "Hello, all."
+    ],
+    "chunks": [
+      "kia ora"
+    ],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-002.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "koutou = you, three or more people."
+  },
+  {
+    "id": "s-1.2-003",
+    "unit": "1.2",
+    "lesson": "1.2.1",
+    "maori": "Kia ora, e hoa.",
+    "english": "Hi, friend.",
+    "pattern": "greet",
+    "kupu": [
+      "kia ora",
+      "e",
+      "hoa"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hello, friend.",
+      "Hi, mate."
+    ],
+    "chunks": [
+      "kia ora"
+    ],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.2-003.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Put e before a name or a word like hoa when you call to someone."
+  },
+  {
+    "id": "s-1.2-004",
+    "unit": "1.2",
+    "lesson": "1.2.2",
+    "maori": "Tēnā koe.",
+    "english": "Greetings to you (one person).",
+    "pattern": "greet-number",
+    "kupu": [
+      "tēnā",
+      "koe"
+    ],
+    "gaps": [
+      "koe"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hello.",
+      "Thank you."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-004.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "More formal than Kia ora."
+  },
+  {
+    "id": "s-1.2-005",
+    "unit": "1.2",
+    "lesson": "1.2.2",
+    "maori": "Tēnā kōrua.",
+    "english": "Greetings to you two.",
+    "pattern": "greet-number",
+    "kupu": [
+      "tēnā",
+      "kōrua"
+    ],
+    "gaps": [
+      "kōrua"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hello, you two.",
+      "Thank you, you two."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-005.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "kōrua = you, two people."
+  },
+  {
+    "id": "s-1.2-006",
+    "unit": "1.2",
+    "lesson": "1.2.2",
+    "maori": "Tēnā koutou.",
+    "english": "Greetings to you all (three or more).",
+    "pattern": "greet-number",
+    "kupu": [
+      "tēnā",
+      "koutou"
+    ],
+    "gaps": [
+      "koutou"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hello, everyone.",
+      "Thank you, everyone."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-006.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.2-007",
+    "unit": "1.2",
+    "lesson": "1.2.3",
+    "maori": "Mōrena.",
+    "english": "Good morning.",
+    "pattern": "greet-time",
+    "kupu": [
+      "mōrena"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Morning."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-time",
+    "say_as": null,
+    "audio": "audio/s-1.2-007.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Borrowed from English 'morning'."
+  },
+  {
+    "id": "s-1.2-008",
+    "unit": "1.2",
+    "lesson": "1.2.3",
+    "maori": "Ata mārie.",
+    "english": "Good morning.",
+    "pattern": "greet-time",
+    "kupu": [
+      "ata",
+      "mārie"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "greet-time",
+    "say_as": null,
+    "audio": "audio/s-1.2-008.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "mārie = peaceful."
+  },
+  {
+    "id": "s-1.2-009",
+    "unit": "1.2",
+    "lesson": "1.2.3",
+    "maori": "Pō mārie.",
+    "english": "Good night.",
+    "pattern": "greet-time",
+    "kupu": [
+      "pō",
+      "mārie"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "greet-time",
+    "say_as": null,
+    "audio": "audio/s-1.2-009.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.2-010",
+    "unit": "1.2",
+    "lesson": "1.2.4",
+    "maori": "Nau mai, haere mai.",
+    "english": "Welcome.",
+    "pattern": "welcome",
+    "kupu": [
+      "nau mai",
+      "haere",
+      "mai"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Welcome!"
+    ],
+    "chunks": [
+      "nau mai"
+    ],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.2-010.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "mai = towards the speaker (Unit 3.6)."
+  },
+  {
+    "id": "s-1.2-011",
+    "unit": "1.2",
+    "lesson": "1.2.5",
+    "maori": "Haere rā.",
+    "english": "Goodbye (to someone leaving).",
+    "pattern": "farewell",
+    "kupu": [
+      "haere",
+      "rā"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Goodbye.",
+      "Bye."
+    ],
+    "chunks": [],
+    "contrast_set": "farewell-who",
+    "say_as": null,
+    "audio": "audio/s-1.2-011.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Said by the person staying."
+  },
+  {
+    "id": "s-1.2-012",
+    "unit": "1.2",
+    "lesson": "1.2.5",
+    "maori": "E noho rā.",
+    "english": "Goodbye (to someone staying).",
+    "pattern": "farewell",
+    "kupu": [
+      "e",
+      "noho",
+      "rā"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Goodbye.",
+      "Bye."
+    ],
+    "chunks": [],
+    "contrast_set": "farewell-who",
+    "say_as": null,
+    "audio": "audio/s-1.2-012.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Said by the person leaving."
+  },
+  {
+    "id": "s-1.2-013",
+    "unit": "1.2",
+    "lesson": "1.2.6",
+    "maori": "Ka kite anō au i a koe.",
+    "english": "See you again (one person).",
+    "pattern": "farewell-number",
+    "kupu": [
+      "kite",
+      "anō",
+      "au",
+      "koe"
+    ],
+    "gaps": [
+      "koe"
+    ],
+    "alternatives": [
+      "Ka kite anō."
+    ],
+    "english_alternatives": [
+      "I'll see you again."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-013.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "You'll often hear, and can say, the short form Ka kite anō."
+  },
+  {
+    "id": "s-1.2-014",
+    "unit": "1.2",
+    "lesson": "1.2.6",
+    "maori": "Ka kite anō au i a kōrua.",
+    "english": "See you two again.",
+    "pattern": "farewell-number",
+    "kupu": [
+      "kite",
+      "anō",
+      "au",
+      "kōrua"
+    ],
+    "gaps": [
+      "kōrua"
+    ],
+    "alternatives": [
+      "Ka kite anō."
+    ],
+    "english_alternatives": [
+      "I'll see you two again."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-014.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.2-015",
+    "unit": "1.2",
+    "lesson": "1.2.6",
+    "maori": "Ka kite anō au i a koutou.",
+    "english": "See you all again.",
+    "pattern": "farewell-number",
+    "kupu": [
+      "kite",
+      "anō",
+      "au",
+      "koutou"
+    ],
+    "gaps": [
+      "koutou"
+    ],
+    "alternatives": [
+      "Ka kite anō."
+    ],
+    "english_alternatives": [
+      "I'll see you all again."
+    ],
+    "chunks": [],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.2-015.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.2-016",
+    "unit": "1.2",
+    "lesson": "1.2.6",
+    "maori": "Mā te wā.",
+    "english": "See you later.",
+    "pattern": "farewell",
+    "kupu": [
+      "mā",
+      "te",
+      "wā"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "Until next time."
+    ],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.2-016.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Literally 'in time'."
+  },
+  {
+    "id": "s-1.3-001",
+    "unit": "1.3",
+    "lesson": "1.3.1",
+    "maori": "Ko wai tō ingoa?",
+    "english": "What is your name?",
+    "pattern": "ko-wai-question",
+    "kupu": [
+      "ko",
+      "wai",
+      "tō",
+      "ingoa"
+    ],
+    "gaps": [
+      "tō"
+    ],
+    "alternatives": [
+      "Ko wai tōu ingoa?"
+    ],
+    "english_alternatives": [
+      "What's your name?"
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-001.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "tō = your (one person). You will also hear tōu."
+  },
+  {
+    "id": "s-1.3-002",
+    "unit": "1.3",
+    "lesson": "1.3.1",
+    "maori": "Ko Hēmi tōku ingoa.",
+    "english": "My name is Hēmi.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "tōku",
+      "ingoa"
+    ],
+    "gaps": [
+      "tōku"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "I'm called Hēmi."
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-002.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "tōku is learned as a fixed phrase until Unit 2.8. Hēmi = James."
+  },
+  {
+    "id": "s-1.3-003",
+    "unit": "1.3",
+    "lesson": "1.3.2",
+    "maori": "Ko Mere tōku ingoa.",
+    "english": "My name is Mere.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "tōku",
+      "ingoa"
+    ],
+    "gaps": [
+      "tōku"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "I'm called Mere."
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-003.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Mere = Mary."
+  },
+  {
+    "id": "s-1.3-004",
+    "unit": "1.3",
+    "lesson": "1.3.2",
+    "maori": "Ko Aroha tōku ingoa.",
+    "english": "My name is Aroha.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "tōku",
+      "ingoa"
+    ],
+    "gaps": [
+      "tōku"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "I'm called Aroha."
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-004.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-005",
+    "unit": "1.3",
+    "lesson": "1.3.3",
+    "maori": "Ko wai koe?",
+    "english": "Who are you?",
+    "pattern": "ko-wai-question",
+    "kupu": [
+      "ko",
+      "wai",
+      "koe"
+    ],
+    "gaps": [
+      "koe"
+    ],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-005.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-006",
+    "unit": "1.3",
+    "lesson": "1.3.3",
+    "maori": "Ko Aroha ahau.",
+    "english": "I am Aroha.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "ahau"
+    ],
+    "gaps": [
+      "ahau"
+    ],
+    "alternatives": [
+      "Ko Aroha au."
+    ],
+    "english_alternatives": [
+      "I'm Aroha."
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-006.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "ahau and au both mean I."
+  },
+  {
+    "id": "s-1.3-007",
+    "unit": "1.3",
+    "lesson": "1.3.3",
+    "maori": "Ko Tama au.",
+    "english": "I am Tama.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "au"
+    ],
+    "gaps": [
+      "au"
+    ],
+    "alternatives": [
+      "Ko Tama ahau."
+    ],
+    "english_alternatives": [
+      "I'm Tama."
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-007.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-008",
+    "unit": "1.3",
+    "lesson": "1.3.4",
+    "maori": "Ko wai ia?",
+    "english": "Who is he/she?",
+    "pattern": "ko-wai-question",
+    "kupu": [
+      "ko",
+      "wai",
+      "ia"
+    ],
+    "gaps": [
+      "ia"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Who is he?",
+      "Who is she?"
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-008.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "ia = he or she. Te reo pronouns don't mark gender."
+  },
+  {
+    "id": "s-1.3-009",
+    "unit": "1.3",
+    "lesson": "1.3.4",
+    "maori": "Ko Rewi ia.",
+    "english": "He is Rewi.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "ia"
+    ],
+    "gaps": [
+      "ia"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "He's Rewi."
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-009.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-010",
+    "unit": "1.3",
+    "lesson": "1.3.4",
+    "maori": "Ko Hine ia.",
+    "english": "She is Hine.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "ia"
+    ],
+    "gaps": [
+      "ia"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "She's Hine."
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-010.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-011",
+    "unit": "1.3",
+    "lesson": "1.3.5",
+    "maori": "Ko wai tōna ingoa?",
+    "english": "What is his/her name?",
+    "pattern": "ko-wai-question",
+    "kupu": [
+      "ko",
+      "wai",
+      "tōna",
+      "ingoa"
+    ],
+    "gaps": [
+      "tōna"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "What is his name?",
+      "What is her name?",
+      "What's her name?",
+      "What's his name?"
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-011.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "tōna = his or her."
+  },
+  {
+    "id": "s-1.3-012",
+    "unit": "1.3",
+    "lesson": "1.3.5",
+    "maori": "Ko Mere tōna ingoa.",
+    "english": "Her name is Mere.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "ko",
+      "tōna",
+      "ingoa"
+    ],
+    "gaps": [
+      "tōna"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "She's called Mere."
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-012.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-013",
+    "unit": "1.3",
+    "lesson": "1.3.6",
+    "maori": "Kia ora, ko Hēmi ahau.",
+    "english": "Hi, I'm Hēmi.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "kia ora",
+      "ko",
+      "ahau"
+    ],
+    "gaps": [
+      "ahau"
+    ],
+    "alternatives": [
+      "Kia ora, ko Hēmi au."
+    ],
+    "english_alternatives": [
+      "Hello, I am Hēmi."
+    ],
+    "chunks": [
+      "kia ora"
+    ],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-013.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.3-014",
+    "unit": "1.3",
+    "lesson": "1.3.6",
+    "maori": "Tēnā koe, ko Aroha tōku ingoa.",
+    "english": "Hello, my name is Aroha.",
+    "pattern": "ko-identify",
+    "kupu": [
+      "tēnā",
+      "koe",
+      "ko",
+      "tōku",
+      "ingoa"
+    ],
+    "gaps": [
+      "tōku"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Greetings, my name is Aroha."
+    ],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.3-014.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-001",
+    "unit": "1.4",
+    "lesson": "1.4.1",
+    "maori": "Nō hea koe?",
+    "english": "Where are you from?",
+    "pattern": "no-hea-question",
+    "kupu": [
+      "nō",
+      "hea",
+      "koe"
+    ],
+    "gaps": [
+      "koe"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Where do you come from?"
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.4-001.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "nō = from (the place you belong to)."
+  },
+  {
+    "id": "s-1.4-002",
+    "unit": "1.4",
+    "lesson": "1.4.1",
+    "maori": "Nō Tāmaki Makaurau ahau.",
+    "english": "I'm from Auckland.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Tāmaki Makaurau",
+      "ahau"
+    ],
+    "gaps": [
+      "Tāmaki Makaurau"
+    ],
+    "alternatives": [
+      "Nō Tāmaki Makaurau au."
+    ],
+    "english_alternatives": [
+      "I am from Auckland."
+    ],
+    "chunks": [
+      "Tāmaki Makaurau"
+    ],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-002.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Place names stay as one tile."
+  },
+  {
+    "id": "s-1.4-003",
+    "unit": "1.4",
+    "lesson": "1.4.2",
+    "maori": "Nō Te Whanganui-a-Tara ahau.",
+    "english": "I'm from Wellington.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Te Whanganui-a-Tara",
+      "ahau"
+    ],
+    "gaps": [
+      "Te Whanganui-a-Tara"
+    ],
+    "alternatives": [
+      "Nō Te Whanganui-a-Tara au."
+    ],
+    "english_alternatives": [
+      "I am from Wellington."
+    ],
+    "chunks": [
+      "Te Whanganui-a-Tara"
+    ],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-003.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-004",
+    "unit": "1.4",
+    "lesson": "1.4.2",
+    "maori": "Nō Ōtautahi au.",
+    "english": "I'm from Christchurch.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Ōtautahi",
+      "au"
+    ],
+    "gaps": [
+      "Ōtautahi"
+    ],
+    "alternatives": [
+      "Nō Ōtautahi ahau."
+    ],
+    "english_alternatives": [
+      "I am from Christchurch."
+    ],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-004.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-005",
+    "unit": "1.4",
+    "lesson": "1.4.2",
+    "maori": "Nō Kirikiriroa ahau.",
+    "english": "I'm from Hamilton.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Kirikiriroa",
+      "ahau"
+    ],
+    "gaps": [
+      "Kirikiriroa"
+    ],
+    "alternatives": [
+      "Nō Kirikiriroa au."
+    ],
+    "english_alternatives": [
+      "I am from Hamilton."
+    ],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-005.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-006",
+    "unit": "1.4",
+    "lesson": "1.4.3",
+    "maori": "Nō hea ia?",
+    "english": "Where is he/she from?",
+    "pattern": "no-hea-question",
+    "kupu": [
+      "nō",
+      "hea",
+      "ia"
+    ],
+    "gaps": [
+      "ia"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Where is he from?",
+      "Where is she from?"
+    ],
+    "chunks": [],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.4-006.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-007",
+    "unit": "1.4",
+    "lesson": "1.4.3",
+    "maori": "Nō Ōtautahi ia.",
+    "english": "He/she is from Christchurch.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Ōtautahi",
+      "ia"
+    ],
+    "gaps": [
+      "Ōtautahi"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "He is from Christchurch.",
+      "She is from Christchurch.",
+      "She's from Christchurch.",
+      "He's from Christchurch."
+    ],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-007.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-008",
+    "unit": "1.4",
+    "lesson": "1.4.4",
+    "maori": "Nō hea a Mere?",
+    "english": "Where is Mere from?",
+    "pattern": "no-hea-question",
+    "kupu": [
+      "nō",
+      "hea",
+      "a"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.4-008.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "a comes before a person's name here."
+  },
+  {
+    "id": "s-1.4-009",
+    "unit": "1.4",
+    "lesson": "1.4.4",
+    "maori": "Nō Kirikiriroa a Mere.",
+    "english": "Mere is from Hamilton.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Kirikiriroa",
+      "a"
+    ],
+    "gaps": [
+      "Kirikiriroa"
+    ],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-009.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-010",
+    "unit": "1.4",
+    "lesson": "1.4.4",
+    "maori": "Nō hea tō hoa?",
+    "english": "Where is your friend from?",
+    "pattern": "no-hea-question",
+    "kupu": [
+      "nō",
+      "hea",
+      "tō",
+      "hoa"
+    ],
+    "gaps": [
+      "tō"
+    ],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "possessive-sg",
+    "say_as": null,
+    "audio": "audio/s-1.4-010.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-011",
+    "unit": "1.4",
+    "lesson": "1.4.5",
+    "maori": "Nō Aotearoa ahau.",
+    "english": "I'm from New Zealand.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Aotearoa",
+      "ahau"
+    ],
+    "gaps": [
+      "Aotearoa"
+    ],
+    "alternatives": [
+      "Nō Aotearoa au."
+    ],
+    "english_alternatives": [
+      "I am from New Zealand."
+    ],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-011.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-012",
+    "unit": "1.4",
+    "lesson": "1.4.5",
+    "maori": "Nō Amerika ahau.",
+    "english": "I'm from America.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Amerika",
+      "ahau"
+    ],
+    "gaps": [
+      "Amerika"
+    ],
+    "alternatives": [
+      "Nō Amerika au."
+    ],
+    "english_alternatives": [
+      "I am from America.",
+      "I'm from the USA."
+    ],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-012.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-013",
+    "unit": "1.4",
+    "lesson": "1.4.5",
+    "maori": "Nō Ingarangi ia.",
+    "english": "He/she is from England.",
+    "pattern": "no-place",
+    "kupu": [
+      "nō",
+      "Ingarangi",
+      "ia"
+    ],
+    "gaps": [
+      "Ingarangi"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "He is from England.",
+      "She is from England."
+    ],
+    "chunks": [],
+    "contrast_set": "place-names",
+    "say_as": null,
+    "audio": "audio/s-1.4-013.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.4-014",
+    "unit": "1.4",
+    "lesson": "1.4.6",
+    "maori": "Ko Hēmi ahau. Nō Kirikiriroa ahau.",
+    "english": "I'm Hēmi. I'm from Hamilton.",
+    "pattern": "no-place",
+    "kupu": [
+      "ko",
+      "ahau",
+      "nō",
+      "Kirikiriroa"
+    ],
+    "gaps": [],
+    "alternatives": [
+      "Ko Hēmi au. Nō Kirikiriroa au."
+    ],
+    "english_alternatives": [
+      "I am Hēmi. I am from Hamilton."
+    ],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.4-014.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.5-001",
+    "unit": "1.5",
+    "lesson": "1.5.3",
+    "maori": "E hia?",
+    "english": "How many?",
+    "pattern": "e-hia",
+    "kupu": [
+      "e",
+      "hia"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.5-001.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.5-002",
+    "unit": "1.5",
+    "lesson": "1.5.3",
+    "maori": "E toru.",
+    "english": "Three.",
+    "pattern": "e-number",
+    "kupu": [
+      "e",
+      "toru"
+    ],
+    "gaps": [
+      "toru"
+    ],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "numbers",
+    "say_as": null,
+    "audio": "audio/s-1.5-002.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Counting things from two to nine uses e before the number."
+  },
+  {
+    "id": "s-1.5-003",
+    "unit": "1.5",
+    "lesson": "1.5.3",
+    "maori": "Kotahi.",
+    "english": "One.",
+    "pattern": "e-number",
+    "kupu": [
+      "kotahi"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "numbers",
+    "say_as": null,
+    "audio": "audio/s-1.5-003.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "One thing is kotahi, not e tahi."
+  },
+  {
+    "id": "s-1.5-004",
+    "unit": "1.5",
+    "lesson": "1.5.3",
+    "maori": "E hia āu kurī?",
+    "english": "How many dogs do you have?",
+    "pattern": "e-hia",
+    "kupu": [
+      "e",
+      "hia",
+      "āu",
+      "kurī"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "How many dogs have you got?"
+    ],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.5-004.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "āu = your (more than one): learned as part of the phrase."
+  },
+  {
+    "id": "s-1.5-005",
+    "unit": "1.5",
+    "lesson": "1.5.3",
+    "maori": "E rua.",
+    "english": "Two.",
+    "pattern": "e-number",
+    "kupu": [
+      "e",
+      "rua"
+    ],
+    "gaps": [
+      "rua"
+    ],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": "numbers",
+    "say_as": null,
+    "audio": "audio/s-1.5-005.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.5-006",
+    "unit": "1.5",
+    "lesson": "1.5.5",
+    "maori": "E hia ō tau?",
+    "english": "How old are you?",
+    "pattern": "age",
+    "kupu": [
+      "e",
+      "hia",
+      "ō",
+      "tau"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.5-006.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "Literally 'how many are your years?'"
+  },
+  {
+    "id": "s-1.5-007",
+    "unit": "1.5",
+    "lesson": "1.5.5",
+    "maori": "E rima ōku tau.",
+    "english": "I'm five years old.",
+    "pattern": "age",
+    "kupu": [
+      "e",
+      "rima",
+      "ōku",
+      "tau"
+    ],
+    "gaps": [
+      "rima"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "I'm five.",
+      "I am five."
+    ],
+    "chunks": [],
+    "contrast_set": "numbers",
+    "say_as": null,
+    "audio": "audio/s-1.5-007.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "ōku = my (more than one), as in ōku tau."
+  },
+  {
+    "id": "s-1.5-008",
+    "unit": "1.5",
+    "lesson": "1.5.5",
+    "maori": "E toru tekau mā whā ōku tau.",
+    "english": "I'm thirty-four.",
+    "pattern": "age",
+    "kupu": [
+      "e",
+      "toru",
+      "tekau",
+      "mā",
+      "whā",
+      "ōku",
+      "tau"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "I'm 34.",
+      "I am thirty-four.",
+      "I'm thirty-four years old."
+    ],
+    "chunks": [],
+    "contrast_set": "numbers",
+    "say_as": null,
+    "audio": "audio/s-1.5-008.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.5-009",
+    "unit": "1.5",
+    "lesson": "1.5.6",
+    "maori": "E hia ōna tau?",
+    "english": "How old is he/she?",
+    "pattern": "age",
+    "kupu": [
+      "e",
+      "hia",
+      "ōna",
+      "tau"
+    ],
+    "gaps": [],
+    "alternatives": [],
+    "english_alternatives": [
+      "How old is she?",
+      "How old is he?"
+    ],
+    "chunks": [],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.5-009.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.5-010",
+    "unit": "1.5",
+    "lesson": "1.5.6",
+    "maori": "E whitu ōna tau.",
+    "english": "He/she is seven.",
+    "pattern": "age",
+    "kupu": [
+      "e",
+      "whitu",
+      "ōna",
+      "tau"
+    ],
+    "gaps": [
+      "whitu"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "She is seven.",
+      "He is seven.",
+      "She's seven years old."
+    ],
+    "chunks": [],
+    "contrast_set": "numbers",
+    "say_as": null,
+    "audio": "audio/s-1.5-010.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-001",
+    "unit": "1.6",
+    "lesson": "1.6.1",
+    "maori": "Kei te pēhea koe?",
+    "english": "How are you?",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "pēhea",
+      "koe"
+    ],
+    "gaps": [
+      "koe"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "How are you going?"
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.6-001.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-002",
+    "unit": "1.6",
+    "lesson": "1.6.1",
+    "maori": "Kei te pai ahau.",
+    "english": "I'm well.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "pai",
+      "ahau"
+    ],
+    "gaps": [
+      "pai"
+    ],
+    "alternatives": [
+      "Kei te pai au."
+    ],
+    "english_alternatives": [
+      "I'm good.",
+      "I'm fine.",
+      "I am well."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-002.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-003",
+    "unit": "1.6",
+    "lesson": "1.6.1",
+    "maori": "Kei te tino pai ahau.",
+    "english": "I'm very well.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "tino",
+      "pai",
+      "ahau"
+    ],
+    "gaps": [
+      "tino"
+    ],
+    "alternatives": [
+      "Kei te tino pai au."
+    ],
+    "english_alternatives": [
+      "I'm really good.",
+      "I'm very good."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": null,
+    "say_as": null,
+    "audio": "audio/s-1.6-003.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": "tino = very, before the word it describes."
+  },
+  {
+    "id": "s-1.6-004",
+    "unit": "1.6",
+    "lesson": "1.6.2",
+    "maori": "Kei te ngenge ahau.",
+    "english": "I'm tired.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "ngenge",
+      "ahau"
+    ],
+    "gaps": [
+      "ngenge"
+    ],
+    "alternatives": [
+      "Kei te ngenge au."
+    ],
+    "english_alternatives": [
+      "I am tired."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-004.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-005",
+    "unit": "1.6",
+    "lesson": "1.6.2",
+    "maori": "Kei te hiakai au.",
+    "english": "I'm hungry.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "hiakai",
+      "au"
+    ],
+    "gaps": [
+      "hiakai"
+    ],
+    "alternatives": [
+      "Kei te hiakai ahau."
+    ],
+    "english_alternatives": [
+      "I am hungry."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-005.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-006",
+    "unit": "1.6",
+    "lesson": "1.6.2",
+    "maori": "Kei te hiainu ahau.",
+    "english": "I'm thirsty.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "hiainu",
+      "ahau"
+    ],
+    "gaps": [
+      "hiainu"
+    ],
+    "alternatives": [
+      "Kei te hiainu au."
+    ],
+    "english_alternatives": [
+      "I am thirsty."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-006.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-007",
+    "unit": "1.6",
+    "lesson": "1.6.3",
+    "maori": "Kei te harikoa ia.",
+    "english": "He/she is happy.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "harikoa",
+      "ia"
+    ],
+    "gaps": [
+      "harikoa"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "She is happy.",
+      "He is happy.",
+      "She's happy.",
+      "He's happy."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-007.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-008",
+    "unit": "1.6",
+    "lesson": "1.6.3",
+    "maori": "Kei te pōuri ia.",
+    "english": "He/she is sad.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "pōuri",
+      "ia"
+    ],
+    "gaps": [
+      "pōuri"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "She is sad.",
+      "He is sad.",
+      "She's sad.",
+      "He's sad."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-008.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-009",
+    "unit": "1.6",
+    "lesson": "1.6.3",
+    "maori": "Kei te riri ia.",
+    "english": "He/she is angry.",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "riri",
+      "ia"
+    ],
+    "gaps": [
+      "riri"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "She is angry.",
+      "He is angry.",
+      "She's angry.",
+      "He's angry."
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "feelings",
+    "say_as": null,
+    "audio": "audio/s-1.6-009.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-010",
+    "unit": "1.6",
+    "lesson": "1.6.4",
+    "maori": "Kei te pēhea ia?",
+    "english": "How is he/she?",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "pēhea",
+      "ia"
+    ],
+    "gaps": [
+      "ia"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "How is she?",
+      "How is he?"
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "pronoun-sg",
+    "say_as": null,
+    "audio": "audio/s-1.6-010.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-011",
+    "unit": "1.6",
+    "lesson": "1.6.5",
+    "maori": "Kei te pēhea kōrua?",
+    "english": "How are you two?",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "pēhea",
+      "kōrua"
+    ],
+    "gaps": [
+      "kōrua"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "How are you both?"
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.6-011.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-012",
+    "unit": "1.6",
+    "lesson": "1.6.5",
+    "maori": "Kei te pēhea koutou?",
+    "english": "How are you all?",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kei te",
+      "pēhea",
+      "koutou"
+    ],
+    "gaps": [
+      "koutou"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "How is everyone?"
+    ],
+    "chunks": [
+      "kei te"
+    ],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.6-012.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  },
+  {
+    "id": "s-1.6-013",
+    "unit": "1.6",
+    "lesson": "1.6.6",
+    "maori": "Kia ora e Mere, kei te pēhea koe?",
+    "english": "Hi Mere, how are you?",
+    "pattern": "kei-te-state",
+    "kupu": [
+      "kia ora",
+      "e",
+      "kei te",
+      "pēhea",
+      "koe"
+    ],
+    "gaps": [
+      "koe"
+    ],
+    "alternatives": [],
+    "english_alternatives": [
+      "Hello Mere, how are you?"
+    ],
+    "chunks": [
+      "kia ora",
+      "kei te"
+    ],
+    "contrast_set": "greet-number",
+    "say_as": null,
+    "audio": "audio/s-1.6-013.mp3",
+    "audio_source": null,
+    "audio_ok": false,
+    "status": "reviewed",
+    "note": null
+  }
+]

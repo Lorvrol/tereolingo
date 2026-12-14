@@ -1,0 +1,260 @@
+[
+  {
+    "id": "1.1",
+    "stage": 1,
+    "title_mi": "Whakahua",
+    "title_en": "Sounds",
+    "goal": "Pronounce every vowel, short and long, and every consonant",
+    "culture_note": "Careful pronunciation shows respect for the language. A wrong vowel length can change the word entirely: keke is cake, kēkē is armpit.",
+    "checkpoint_prompts": [
+      {
+        "prompt": "Read aloud: keke",
+        "answer_ids": []
+      },
+      {
+        "prompt": "kēkē",
+        "answer_ids": []
+      },
+      {
+        "prompt": "wahine",
+        "answer_ids": []
+      },
+      {
+        "prompt": "wāhine",
+        "answer_ids": []
+      },
+      {
+        "prompt": "tangata",
+        "answer_ids": []
+      },
+      {
+        "prompt": "tāngata",
+        "answer_ids": []
+      }
+    ],
+    "tikanga": false,
+    "lessons": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6"
+    ]
+  },
+  {
+    "id": "1.2",
+    "stage": 1,
+    "title_mi": "Mihi",
+    "title_en": "Greetings",
+    "goal": "Greet and farewell one, two or many people",
+    "culture_note": "Haere rā is said to the person who is leaving; E noho rā is said by the person leaving to those who stay. Formal greetings often come with a harirū (handshake) and a hongi (pressing noses).",
+    "checkpoint_prompts": [
+      {
+        "prompt": "Greet one person",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Greet two people",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Greet a group",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say good morning",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Farewell someone who is leaving",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Farewell people who are staying",
+        "answer_ids": []
+      }
+    ],
+    "tikanga": false,
+    "lessons": [
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.2.4",
+      "1.2.5",
+      "1.2.6"
+    ]
+  },
+  {
+    "id": "1.3",
+    "stage": 1,
+    "title_mi": "Ko wai koe?",
+    "title_en": "Names",
+    "goal": "Say your name and ask others theirs",
+    "culture_note": "Names carry identity. Saying and spelling someone's name correctly, macrons included, shows respect.",
+    "checkpoint_prompts": [
+      {
+        "prompt": "Ask someone's name",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say your name with tōku ingoa",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say who you are with ahau",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask who someone is",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say who she is (Hine)",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask what his name is",
+        "answer_ids": []
+      }
+    ],
+    "tikanga": false,
+    "lessons": [
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.4",
+      "1.3.5",
+      "1.3.6"
+    ]
+  },
+  {
+    "id": "1.4",
+    "stage": 1,
+    "title_mi": "Nō hea koe?",
+    "title_en": "Where I'm from",
+    "goal": "Say where you and others are from",
+    "culture_note": "Many places in Aotearoa are known by Māori names in everyday use, such as Tāmaki Makaurau and Ōtautahi.",
+    "checkpoint_prompts": [
+      {
+        "prompt": "Ask where someone is from",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say you're from Auckland",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say you're from America",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask where she is from",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say Mere is from Hamilton",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say your name and where you're from",
+        "answer_ids": []
+      }
+    ],
+    "tikanga": false,
+    "lessons": [
+      "1.4.1",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "1.4.5",
+      "1.4.6"
+    ]
+  },
+  {
+    "id": "1.5",
+    "stage": 1,
+    "title_mi": "Ngā tau",
+    "title_en": "Numbers",
+    "goal": "Count to 100; ask and give age",
+    "culture_note": null,
+    "checkpoint_prompts": [
+      {
+        "prompt": "Count from one to ten",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say 25",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say 100",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask how old someone is",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say you are 34",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask how many dogs someone has",
+        "answer_ids": []
+      }
+    ],
+    "tikanga": false,
+    "lessons": [
+      "1.5.1",
+      "1.5.2",
+      "1.5.3",
+      "1.5.4",
+      "1.5.5",
+      "1.5.6"
+    ]
+  },
+  {
+    "id": "1.6",
+    "stage": 1,
+    "title_mi": "Kei te pēhea koe?",
+    "title_en": "Feelings",
+    "goal": "Ask how someone is and answer",
+    "culture_note": null,
+    "checkpoint_prompts": [
+      {
+        "prompt": "Ask one person how they are",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say you're very well",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say you're tired",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Say she is happy",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask two people how they are",
+        "answer_ids": []
+      },
+      {
+        "prompt": "Ask a group how they are",
+        "answer_ids": []
+      }
+    ],
+    "tikanga": false,
+    "lessons": [
+      "1.6.1",
+      "1.6.2",
+      "1.6.3",
+      "1.6.4",
+      "1.6.5",
+      "1.6.6"
+    ]
+  }
+]
