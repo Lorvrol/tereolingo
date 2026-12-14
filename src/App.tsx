@@ -1,37 +1,77 @@
-// Milestone 1: a page to check the imported content and try the answer checker.
-// The lesson player replaces this in milestone 2.
+// Home for milestone 2: start the hard-wired lesson 1.3.1, see the imported content,
+// and try the answer checker. The home path replaces this in milestone 5.
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { loadContent } from './content/load.ts'
 import { LIVE_STATUSES, type ContentFiles, type Sentence } from './content/types.ts'
-import { createChecker, type CheckResult, type Lang } from './lib/checker.ts'
+import { createChecker, type Checker, type CheckResult, type Lang } from './lib/checker.ts'
+import { LessonPlayer } from './lesson/LessonPlayer.tsx'
+import { LESSON_1_3_1 } from './lesson/plans.ts'
 
 const MACRON_KEYS = ['ā', 'ē', 'ī', 'ō', 'ū']
+const TRY_LESSON = '1.3.1'
 
 export default function App() {
   const [content, setContent] = useState<ContentFiles | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
+  const [inLesson, setInLesson] = useState(false)
 
   useEffect(() => {
     loadContent().then(setContent, (e: unknown) => setLoadError(String(e)))
   }, [])
 
+  const check = useMemo(
+    () =>
+      content &&
+      createChecker({
+        equivalences: content.lists.equivalences,
+        doubleVowelWords: content.lists.double_vowel_words,
+      }),
+    [content],
+  )
+
+  if (content && check && inLesson) {
+    return (
+      <LessonPlayer content={content} check={check} lessonId={TRY_LESSON} plan={LESSON_1_3_1} onExit={() => setInLesson(false)} />
+    )
+  }
+
   return (
     <main className="page">
       <header className="masthead">
-        <p className="eyebrow">Milestone 1</p>
+        <p className="eyebrow">Milestone 2</p>
         <h1>Te Reo Lingo</h1>
-        <p className="muted">Content import and the answer checker. Lessons arrive in milestone 2.</p>
+        <p className="muted">The lesson player, with lesson {TRY_LESSON} to try. Audio arrives in milestone 3.</p>
       </header>
       {loadError && <p className="error-text">{loadError}</p>}
       {!content && !loadError && <p className="muted">Loading content…</p>}
-      {content && (
+      {content && check && (
         <>
+          <TryLesson content={content} onStart={() => setInLesson(true)} />
           <ContentSummary content={content} />
-          <CheckerTryout content={content} />
+          <CheckerTryout content={content} check={check} />
         </>
       )}
     </main>
+  )
+}
+
+function TryLesson({ content, onStart }: { content: ContentFiles; onStart: () => void }) {
+  const lesson = content.lessons.find((l) => l.id === TRY_LESSON)
+  const unit = content.units.find((u) => u.id === lesson?.unit)
+  if (!lesson) return <p className="error-text">Lesson {TRY_LESSON} isn't in the content.</p>
+  return (
+    <section className="card lesson-card" aria-labelledby="try-heading">
+      <p className="eyebrow">
+        Unit {unit?.id} · {unit?.title_en}
+      </p>
+      <h2 id="try-heading">
+        {lesson.id} {lesson.focus}
+      </h2>
+      <button type="button" className="primary" onClick={onStart}>
+        Start lesson
+      </button>
+    </section>
   )
 }
 
@@ -59,15 +99,7 @@ function ContentSummary({ content }: { content: ContentFiles }) {
   )
 }
 
-function CheckerTryout({ content }: { content: ContentFiles }) {
-  const check = useMemo(
-    () =>
-      createChecker({
-        equivalences: content.lists.equivalences,
-        doubleVowelWords: content.lists.double_vowel_words,
-      }),
-    [content],
-  )
+function CheckerTryout({ content, check }: { content: ContentFiles; check: Checker }) {
   const live = content.sentences.filter((s) => LIVE_STATUSES.includes(s.status))
   const [sentenceId, setSentenceId] = useState(live[0]?.id ?? '')
   const [lang, setLang] = useState<Lang>('mi')
