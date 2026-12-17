@@ -13,7 +13,7 @@ reads (for example a respelling) without changing the text the learner sees.
 Settings come from environment variables, or from a .env file in the current folder:
     ELEVENLABS_API_KEY   your key (keep it out of git)
     ELEVENLABS_VOICE_ID  the voice to use, copied from My Voices in the ElevenLabs app
-    ELEVENLABS_MODEL     optional, default eleven_v3 (one of the models that lists Māori)
+    ELEVENLABS_MODEL     optional, default eleven_v4 (lists Māori and accepts language_code=mi)
 
 Existing files are skipped, so re-running only fills gaps and spends no credits on
 clips you already have. Use --force to regenerate. Standard library only.
@@ -29,7 +29,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-DEFAULT_MODEL = "eleven_v3"
+DEFAULT_MODEL = "eleven_v4"
 OUTPUT_FORMAT = "mp3_44100_128"  # the API's default, available on the free plan
 
 

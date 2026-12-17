@@ -43,7 +43,7 @@ Live, editable versions (Ben may update them; ask him for a fresh export if some
 
 ## Audio
 
-- Generated with ElevenLabs, model `eleven_v3`, using Ben's own designed voices (designed voices work through the API on the free plan; library voices don't):
+- Generated with ElevenLabs, model `eleven_v4` with `language_code=mi` (chosen over `eleven_v3`, which doesn't support Māori, after Ben compared the minimal pairs), using Ben's own designed voices (designed voices work through the API on the free plan; library voices don't):
   - Te Reo Lingo – Tāne (main): `3ze1IEpE11guyLxCAShw`
   - Te Reo Lingo – Wahine (second speaker in exchanges): `MDhy6lbN5UQsuFI7BgCH`
 - Ben sets up the key once with `npx -y @elevenlabs/cli@latest onboard init` (it writes `.env`). Then add `ELEVENLABS_VOICE_ID=3ze1IEpE11guyLxCAShw` to `.env`.
