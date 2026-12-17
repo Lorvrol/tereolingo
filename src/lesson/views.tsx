@@ -2,6 +2,8 @@
 // `onReady` (Check button) or, for Match pairs, `onComplete`.
 
 import { useEffect, useRef, useState } from 'react'
+import { ListenPanel } from '../audio/AudioButtons.tsx'
+import { playClip } from '../audio/player.ts'
 import type {
   FillGapExercise,
   LessonContext,
@@ -35,10 +37,15 @@ export function ListenPickView({ exercise, ctx, locked, verdict, onReady }: View
 
   return (
     <>
-      {exercise.mode === 'read' && (
+      {exercise.mode === 'read' ? (
         <p className="read-text" lang="mi">
           {sentence.maori}
         </p>
+      ) : (
+        <>
+          <ListenPanel path={sentence.audio} />
+          <p className="hint left">No te reo is shown: listen only.</p>
+        </>
       )}
       <div className="options" role="radiogroup" aria-label="Meanings">
         {exercise.options.map((option, i) => {
@@ -213,6 +220,8 @@ export function MatchPairsView({ exercise, onComplete }: MatchPairsProps) {
 
   function tap(side: Side, id: string) {
     if (matched.includes(id) || flash) return
+    const audio = side === 'left' ? exercise.pairs.find((p) => p.id === id)?.audio : null
+    if (audio) void playClip(audio)
     if (!selected || selected.side === side) {
       setSelected(selected?.side === side && selected.id === id ? null : { side, id })
       return

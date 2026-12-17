@@ -6,11 +6,12 @@
 // Writes public/content/*.json and tools/items.csv (for the audio generator).
 // If the sheet has errors, nothing is written and the command fails.
 
-import { mkdir, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import readXlsxFile from 'read-excel-file/node'
-import { buildContent, type Issue, type Sheet } from './content-import/build.ts'
+import { buildContent, type AudioInventory, type Issue, type Sheet } from './content-import/build.ts'
+import { parseCsvRecords } from './content-import/csv.ts'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const workbook = path.resolve(process.argv[2] ?? path.join(root, 'content', 'te-reo-lingo-content.xlsx'))
@@ -20,9 +21,25 @@ function show(issue: Issue): string {
   return `  ${where}: ${issue.message}`
 }
 
+/** The clips in public/audio/ and the generator's log, if there are any yet. */
+async function readAudio(dir: string): Promise<AudioInventory> {
+  const names = await readdir(dir).catch(() => [] as string[])
+  const files = new Set(names.filter((n) => n.endsWith('.mp3')))
+  const logText = await readFile(path.join(dir, 'audio_log.csv'), 'utf8').catch(() => '')
+  const log = parseCsvRecords(logText).map((r) => ({
+    id: r.id ?? '',
+    spoken_text: r.spoken_text ?? '',
+    audio_source: r.audio_source ?? '',
+    model: r.model,
+    voice_id: r.voice_id,
+  }))
+  return { files, log }
+}
+
 const raw = await readXlsxFile(workbook)
 const sheets: Sheet[] = raw.map((s) => ({ name: s.sheet, rows: s.data }))
-const { content, itemsCsv, errors, warnings } = buildContent(sheets)
+const audio = await readAudio(path.join(root, 'public', 'audio'))
+const { content, itemsCsv, errors, warnings } = buildContent(sheets, audio)
 
 console.log(`Read ${path.relative(root, workbook)}`)
 if (warnings.length) {
@@ -49,3 +66,18 @@ console.log(
     `${c.contrast_sets.length} contrast sets, ${c.units.length} units, ${c.lessons.length} lessons.`,
 )
 console.log(`Wrote tools/items.csv: ${itemsCsv.trim().split('\n').length - 1} audio items.`)
+
+const clips = [
+  ...c.sentences,
+  ...c.kupu,
+  ...c.minimal_pairs.flatMap((p) => [
+    { ...p.short, audio_ok: p.audio_ok },
+    { ...p.long, audio_ok: p.audio_ok },
+  ]),
+]
+const present = clips.filter((i) => i.has_audio).length
+const approved = clips.filter((i) => i.audio_ok).length
+console.log(
+  `Audio: ${present} of ${clips.length} clips present, ${approved} approved` +
+    (present > approved ? `, ${present - approved} waiting for a listen (Audio check page).` : '.'),
+)

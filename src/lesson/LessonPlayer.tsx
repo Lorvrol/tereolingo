@@ -2,6 +2,7 @@
 // panel and Continue. Nothing advances on a timer.
 
 import { useCallback, useMemo, useState } from 'react'
+import { AudioButtons } from '../audio/AudioButtons.tsx'
 import type { ContentFiles } from '../content/types.ts'
 import type { Checker } from '../lib/checker.ts'
 import { createLessonContext, rebuild, type Exercise, type LessonContext } from './exercises.ts'
@@ -244,6 +245,8 @@ function FeedbackPanel({ feedback, after, onContinue }: { feedback: Feedback; af
       )}
 
       <div className="feedback-actions">
+        {/* A right answer plays its audio (Exercise Spec, Result categories). */}
+        {feedback.audio && <AudioButtons path={feedback.audio} autoPlay={feedback.right} />}
         <button
           type="button"
           className="link-button"

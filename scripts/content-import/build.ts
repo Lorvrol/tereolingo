@@ -5,7 +5,9 @@
 // should look at, but that don't break anything, are warnings.
 
 import {
+  AUDIO_SOURCES,
   STATUSES,
+  type AudioSource,
   type ContentFiles,
   type ContrastSet,
   type Exchange,
@@ -33,6 +35,23 @@ export interface Issue {
   message: string
 }
 
+/** What is in public/audio/: the clip files and the generator's log (audio_log.csv). */
+export interface AudioInventory {
+  /** File names, e.g. "s-1.3-001.mp3". */
+  files: ReadonlySet<string>
+  log: readonly AudioLogEntry[]
+}
+
+export interface AudioLogEntry {
+  id: string
+  spoken_text: string
+  audio_source: string
+  model?: string
+  voice_id?: string
+}
+
+export const NO_AUDIO: AudioInventory = { files: new Set(), log: [] }
+
 export interface BuildResult {
   content: ContentFiles
   /** tools/items.csv for the audio generator: id, text, say_as. */
@@ -56,11 +75,41 @@ interface Row {
   get(column: string): Cell
 }
 
-export function buildContent(sheets: Sheet[]): BuildResult {
+export function buildContent(sheets: Sheet[], audio: AudioInventory = NO_AUDIO): BuildResult {
   const errors: Issue[] = []
   const warnings: Issue[] = []
   const error = (tab: string, row: number | null, message: string) => errors.push({ tab, row, message })
   const warn = (tab: string, row: number | null, message: string) => warnings.push({ tab, row, message })
+
+  // ---- Audio files ----------------------------------------------------------
+
+  // The latest log line for each id wins (a clip regenerated with --force logs again).
+  const logById = new Map<string, AudioLogEntry>()
+  for (const entry of audio.log) logById.set(entry.id, entry)
+
+  /**
+   * Whether an item's clip can be used. A clip made before the text (or say_as) changed
+   * is out of date: it says the old words, so it isn't used until it's regenerated.
+   */
+  function clip(tab: string, row: number, id: string, text: string, sayAs: string | null, approved: boolean) {
+    const file = `${id}.mp3`
+    const exists = audio.files.has(file)
+    const entry = logById.get(id)
+    const spoken = nfc(sayAs ?? text)
+    const stale = exists && entry !== undefined && nfc(entry.spoken_text) !== spoken
+    const hasAudio = exists && !stale
+    if (stale) {
+      warn(tab, row, `${id}: the clip says "${entry!.spoken_text}", but the text is now "${spoken}". Regenerate it with --only ${id} --force.`)
+    }
+    if (approved && !exists) warn(tab, row, `${id} is marked Audio OK, but public/audio/${file} is missing.`)
+    if (exists && !entry) warn(tab, row, `public/audio/${file} has no line in audio_log.csv, so its source is unknown.`)
+    let source: AudioSource | null = null
+    if (hasAudio && entry) {
+      if ((AUDIO_SOURCES as readonly string[]).includes(entry.audio_source)) source = entry.audio_source as AudioSource
+      else warn(tab, row, `${id}: audio_source "${entry.audio_source}" in audio_log.csv should be one of ${AUDIO_SOURCES.join(', ')}.`)
+    }
+    return { audio: `audio/${file}`, audio_source: source, has_audio: hasAudio, audio_ok: approved && hasAudio }
+  }
 
   // ---- Reading cells -------------------------------------------------------
 
@@ -244,6 +293,7 @@ export function buildContent(sheets: Sheet[]): BuildResult {
 
     const itemStatus = status(S, r)
     flag(S, r, id, itemStatus)
+    const spokenAs = sayAs(S, r)
     sentences.push({
       id,
       unit,
@@ -257,10 +307,8 @@ export function buildContent(sheets: Sheet[]): BuildResult {
       english_alternatives: split(text(r.get('English alternatives')), /\s*\|\s*/),
       chunks,
       contrast_set: contrastSet(S, r),
-      say_as: sayAs(S, r),
-      audio: `audio/${id}.mp3`,
-      audio_source: null,
-      audio_ok: bool(S, r, 'Audio OK'),
+      say_as: spokenAs,
+      ...clip(S, r.row, id, maori, spokenAs, bool(S, r, 'Audio OK')),
       status: itemStatus,
       note: text(r.get('Teaching note')) || null,
     })
@@ -283,18 +331,18 @@ export function buildContent(sheets: Sheet[]): BuildResult {
     const lesson = lessonOf(K, r)
     const itemStatus = status(K, r)
     flag(K, r, id, itemStatus)
+    const maori = reo(K, r.row, 'Te reo', required(K, r, 'Te reo'))
+    const spokenAs = sayAs(K, r)
     kupu.push({
       id,
       unit: lesson ? unitOfLesson(lesson) : '',
       lesson,
-      maori: reo(K, r.row, 'Te reo', required(K, r, 'Te reo')),
+      maori,
       english: required(K, r, 'English'),
       topic: required(K, r, 'Topic'),
       alternatives: reoList(K, r.row, 'Alternatives', split(text(r.get('Alternatives')), /\s*\|\s*/)),
-      say_as: sayAs(K, r),
-      audio: `audio/${id}.mp3`,
-      audio_source: null,
-      audio_ok: bool(K, r, 'Audio OK'),
+      say_as: spokenAs,
+      ...clip(K, r.row, id, maori, spokenAs, bool(K, r, 'Audio OK')),
       status: itemStatus,
       note: text(r.get('Teaching note')) || null,
     })
@@ -311,22 +359,26 @@ export function buildContent(sheets: Sheet[]): BuildResult {
     claimId(P, r.row, id)
     claimId(P, r.row, `${id}-short`)
     claimId(P, r.row, `${id}-long`)
-    const word = (suffix: 'short' | 'long', column: string, meaning: string, sayAsColumn: string) => ({
-      id: `${id}-${suffix}`,
-      maori: reo(P, r.row, column, required(P, r, column)),
-      english: required(P, r, meaning),
-      audio: `audio/${id}-${suffix}.mp3`,
-      say_as: text(r.get(sayAsColumn)) ? reo(P, r.row, sayAsColumn, text(r.get(sayAsColumn))) : null,
-    })
+    const approved = bool(P, r, 'Audio OK')
+    const word = (suffix: 'short' | 'long', column: string, meaning: string, sayAsColumn: string) => {
+      const wordId = `${id}-${suffix}`
+      const maori = reo(P, r.row, column, required(P, r, column))
+      const spokenAs = text(r.get(sayAsColumn)) ? reo(P, r.row, sayAsColumn, text(r.get(sayAsColumn))) : null
+      const { audio_ok: _unused, ...state } = clip(P, r.row, wordId, maori, spokenAs, approved)
+      return { id: wordId, maori, english: required(P, r, meaning), say_as: spokenAs, ...state }
+    }
     const itemStatus = status(P, r)
     flag(P, r, id, itemStatus)
+    const short = word('short', 'Short', 'Meaning', 'Say as (short)')
+    const long = word('long', 'Long', 'Meaning (long)', 'Say as (long)')
     pairs.push({
       id,
       unit: '',
-      short: word('short', 'Short', 'Meaning', 'Say as (short)'),
-      long: word('long', 'Long', 'Meaning (long)', 'Say as (long)'),
+      short,
+      long,
       status: itemStatus,
-      audio_ok: bool(P, r, 'Audio OK'),
+      // Sound check needs both clips: one Audio OK covers the pair.
+      audio_ok: approved && short.has_audio && long.has_audio,
     })
   }
 

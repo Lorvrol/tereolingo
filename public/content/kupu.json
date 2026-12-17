@@ -10,6 +10,7 @@
     "say_as": null,
     "audio": "audio/k-kai.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short a and the ai vowel pair."
@@ -25,6 +26,7 @@
     "say_as": null,
     "audio": "audio/k-kete.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short e."
@@ -40,6 +42,7 @@
     "say_as": null,
     "audio": "audio/k-ika.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short i."
@@ -55,6 +58,7 @@
     "say_as": null,
     "audio": "audio/k-ora.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short o. As in Kia ora."
@@ -70,6 +74,7 @@
     "say_as": null,
     "audio": "audio/k-utu.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short u."
@@ -85,6 +90,7 @@
     "say_as": null,
     "audio": "audio/k-papa-long.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Long ā."
@@ -100,6 +106,7 @@
     "say_as": null,
     "audio": "audio/k-keke-long.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Long ē. Compare keke, cake."
@@ -115,6 +122,7 @@
     "say_as": null,
     "audio": "audio/k-ti.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Long ī."
@@ -130,6 +138,7 @@
     "say_as": null,
     "audio": "audio/k-korero.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Long ō."
@@ -145,6 +154,7 @@
     "say_as": null,
     "audio": "audio/k-kumara.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Long ū."
@@ -160,6 +170,7 @@
     "say_as": null,
     "audio": "audio/k-hoa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "h."
@@ -175,6 +186,7 @@
     "say_as": null,
     "audio": "audio/k-maunga.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "m, and ng in the middle of a word."
@@ -190,6 +202,7 @@
     "say_as": null,
     "audio": "audio/k-nui.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "n."
@@ -205,6 +218,7 @@
     "say_as": null,
     "audio": "audio/k-pai.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "p."
@@ -220,6 +234,7 @@
     "say_as": null,
     "audio": "audio/k-tahi.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "t."
@@ -235,6 +250,7 @@
     "say_as": null,
     "audio": "audio/k-rua.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "r: a light tap, not an English r."
@@ -250,6 +266,7 @@
     "say_as": null,
     "audio": "audio/k-wai-water.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "w. Same spelling as wai, who (Unit 1.3)."
@@ -265,6 +282,7 @@
     "say_as": null,
     "audio": "audio/k-nga.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "ng as in singer."
@@ -280,6 +298,7 @@
     "say_as": null,
     "audio": "audio/k-whare.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "wh usually sounds like f."
@@ -295,6 +314,7 @@
     "say_as": null,
     "audio": "audio/k-aotearoa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "The ao and ea vowel pairs."
@@ -312,6 +332,7 @@
     "say_as": null,
     "audio": "audio/k-au.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "The au vowel pair."
@@ -327,6 +348,7 @@
     "say_as": null,
     "audio": "audio/k-koe.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "The oe vowel pair."
@@ -342,6 +364,7 @@
     "say_as": null,
     "audio": "audio/k-koutou.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "The ou vowel pair."
@@ -357,6 +380,7 @@
     "say_as": null,
     "audio": "audio/k-wahine.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short a. Compare wāhine, women."
@@ -372,6 +396,7 @@
     "say_as": null,
     "audio": "audio/k-tangata.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Short a. Compare tāngata, people."
@@ -387,6 +412,7 @@
     "say_as": null,
     "audio": "audio/k-korua.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -402,6 +428,7 @@
     "say_as": null,
     "audio": "audio/k-ata.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -417,6 +444,7 @@
     "say_as": null,
     "audio": "audio/k-po.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -432,6 +460,7 @@
     "say_as": null,
     "audio": "audio/k-marie.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -447,6 +476,7 @@
     "say_as": null,
     "audio": "audio/k-haere.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -462,6 +492,7 @@
     "say_as": null,
     "audio": "audio/k-noho.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -477,6 +508,7 @@
     "say_as": null,
     "audio": "audio/k-kite.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -492,6 +524,7 @@
     "say_as": null,
     "audio": "audio/k-ano.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -507,6 +540,7 @@
     "say_as": null,
     "audio": "audio/k-wa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -522,6 +556,7 @@
     "say_as": null,
     "audio": "audio/k-ko.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Comes before the name or thing being identified."
@@ -537,6 +572,7 @@
     "say_as": null,
     "audio": "audio/k-wai-who.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Same spelling as wai, water."
@@ -552,6 +588,7 @@
     "say_as": null,
     "audio": "audio/k-ingoa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -569,6 +606,7 @@
     "say_as": null,
     "audio": "audio/k-to.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -584,6 +622,7 @@
     "say_as": null,
     "audio": "audio/k-toku.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -601,6 +640,7 @@
     "say_as": null,
     "audio": "audio/k-ahau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -616,6 +656,7 @@
     "say_as": null,
     "audio": "audio/k-ia.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "One word for he and she."
@@ -631,6 +672,7 @@
     "say_as": null,
     "audio": "audio/k-tona.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -646,6 +688,7 @@
     "say_as": null,
     "audio": "audio/k-no.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -661,6 +704,7 @@
     "say_as": null,
     "audio": "audio/k-hea.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -676,6 +720,7 @@
     "say_as": null,
     "audio": "audio/k-tamaki-makaurau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "One tile."
@@ -691,6 +736,7 @@
     "say_as": null,
     "audio": "audio/k-te-whanganui-a-tara.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "One tile."
@@ -706,6 +752,7 @@
     "say_as": null,
     "audio": "audio/k-otautahi.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -721,6 +768,7 @@
     "say_as": null,
     "audio": "audio/k-kirikiriroa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -736,6 +784,7 @@
     "say_as": null,
     "audio": "audio/k-a-personal.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -751,6 +800,7 @@
     "say_as": null,
     "audio": "audio/k-amerika.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -768,6 +818,7 @@
     "say_as": null,
     "audio": "audio/k-ingarangi.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -783,6 +834,7 @@
     "say_as": null,
     "audio": "audio/k-toru.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -798,6 +850,7 @@
     "say_as": null,
     "audio": "audio/k-wha.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -813,6 +866,7 @@
     "say_as": null,
     "audio": "audio/k-rima.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -828,6 +882,7 @@
     "say_as": null,
     "audio": "audio/k-ono.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -843,6 +898,7 @@
     "say_as": null,
     "audio": "audio/k-whitu.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -858,6 +914,7 @@
     "say_as": null,
     "audio": "audio/k-waru.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -873,6 +930,7 @@
     "say_as": null,
     "audio": "audio/k-iwa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -888,6 +946,7 @@
     "say_as": null,
     "audio": "audio/k-tekau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -903,6 +962,7 @@
     "say_as": null,
     "audio": "audio/k-hia.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -918,6 +978,7 @@
     "say_as": null,
     "audio": "audio/k-kotahi.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -933,6 +994,7 @@
     "say_as": null,
     "audio": "audio/k-kuri.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -948,6 +1010,7 @@
     "say_as": null,
     "audio": "audio/k-ma.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "tekau mā tahi = ten and one = 11."
@@ -963,6 +1026,7 @@
     "say_as": null,
     "audio": "audio/k-tekau-ma-tahi.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -978,6 +1042,7 @@
     "say_as": null,
     "audio": "audio/k-rua-tekau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -993,6 +1058,7 @@
     "say_as": null,
     "audio": "audio/k-rua-tekau-ma-rima.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1008,6 +1074,7 @@
     "say_as": null,
     "audio": "audio/k-rau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1023,6 +1090,7 @@
     "say_as": null,
     "audio": "audio/k-kotahi-rau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1038,6 +1106,7 @@
     "say_as": null,
     "audio": "audio/k-tau.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1053,6 +1122,7 @@
     "say_as": null,
     "audio": "audio/k-oku.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Learned in ōku tau."
@@ -1068,6 +1138,7 @@
     "say_as": null,
     "audio": "audio/k-ona.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": "Learned in ōna tau."
@@ -1083,6 +1154,7 @@
     "say_as": null,
     "audio": "audio/k-pehea.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1098,6 +1170,7 @@
     "say_as": null,
     "audio": "audio/k-tino.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1113,6 +1186,7 @@
     "say_as": null,
     "audio": "audio/k-ngenge.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1128,6 +1202,7 @@
     "say_as": null,
     "audio": "audio/k-hiakai.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1143,6 +1218,7 @@
     "say_as": null,
     "audio": "audio/k-hiainu.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1158,6 +1234,7 @@
     "say_as": null,
     "audio": "audio/k-harikoa.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1173,6 +1250,7 @@
     "say_as": null,
     "audio": "audio/k-pouri.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null
@@ -1188,6 +1266,7 @@
     "say_as": null,
     "audio": "audio/k-riri.mp3",
     "audio_source": null,
+    "has_audio": false,
     "audio_ok": false,
     "status": "reviewed",
     "note": null

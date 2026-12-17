@@ -10,11 +10,18 @@ export const LIVE_STATUSES: readonly Status[] = ['reviewed', 'verified']
 
 export type AudioSource = 'elevenlabs' | 'papareo' | 'human'
 
+export const AUDIO_SOURCES: readonly AudioSource[] = ['elevenlabs', 'papareo', 'human']
+
 interface Audio {
   /** Path under public/, e.g. "audio/s-1.3-001.mp3". The file may not exist yet. */
   audio: string
   audio_source: AudioSource | null
-  /** Set once the reviewer has listened and approved the clip. */
+  /** The clip exists and matches the current text (not made before an edit). */
+  has_audio: boolean
+  /**
+   * The reviewer has listened and approved the clip (Audio OK in the sheet), and it
+   * still exists and matches the text. Only then does the app play it.
+   */
   audio_ok: boolean
   /** Respelling for the voice generator; the learner never sees it. */
   say_as: string | null
@@ -59,6 +66,8 @@ export interface MinimalPairWord {
   maori: string
   english: string
   audio: string
+  audio_source: AudioSource | null
+  has_audio: boolean
   say_as: string | null
 }
 
@@ -68,7 +77,7 @@ export interface MinimalPair {
   short: MinimalPairWord
   long: MinimalPairWord
   status: Status
-  /** Both clips approved. Sound check uses the pair only when this is true. */
+  /** Both clips approved and present. Sound check uses the pair only when this is true. */
   audio_ok: boolean
 }
 

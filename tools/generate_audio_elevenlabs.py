@@ -2,9 +2,10 @@
 """Generate te reo audio for Te Reo Lingo with the ElevenLabs API.
 
 Usage (from the project folder):
-    python3 generate_audio_elevenlabs.py items.csv audio --dry-run      # count characters, call nothing
-    python3 generate_audio_elevenlabs.py items.csv audio --only mp-     # test: minimal pairs only
-    python3 generate_audio_elevenlabs.py items.csv audio                # everything not yet generated
+    python3 tools/generate_audio_elevenlabs.py tools/items.csv public/audio --dry-run       # count characters, call nothing
+    python3 tools/generate_audio_elevenlabs.py tools/items.csv public/audio --only mp-      # minimal pairs only
+    python3 tools/generate_audio_elevenlabs.py tools/items.csv public/audio                 # everything not yet generated
+    python3 tools/generate_audio_elevenlabs.py tools/items.csv public/audio --only k-to --force   # redo one clip
 
 items.csv columns: id, text, and optionally say_as. say_as replaces what the voice
 reads (for example a respelling) without changing the text the learner sees.
@@ -63,8 +64,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("items_csv")
     parser.add_argument("out_dir")
-    parser.add_argument("--only", action="append", default=[], metavar="PREFIX",
-                        help="only ids starting with PREFIX (repeatable), e.g. --only mp-")
+    parser.add_argument("--only", action="append", default=[], metavar="ID_OR_PREFIX",
+                        help="only this id, or ids starting with this prefix if no id matches "
+                             "exactly (repeatable), e.g. --only mp- or --only k-to")
     parser.add_argument("--force", action="store_true", help="regenerate files that already exist")
     parser.add_argument("--dry-run", action="store_true", help="list what would be generated and the character count")
     parser.add_argument("--no-language-code", action="store_true", help="don't send language_code=mi")
@@ -81,10 +83,17 @@ def main() -> int:
     with open(args.items_csv, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
 
+    # An --only value that is a whole id means just that id (so --only k-to doesn't also
+    # regenerate k-toku and k-tona); anything else is a prefix, like --only mp-.
+    all_ids = {row["id"].strip() for row in rows}
+
+    def wanted(item_id):
+        return any(item_id == p if p in all_ids else item_id.startswith(p) for p in args.only)
+
     todo = []
     for row in rows:
         item_id = row["id"].strip()
-        if args.only and not any(item_id.startswith(p) for p in args.only):
+        if args.only and not wanted(item_id):
             continue
         target = out / f"{item_id}.mp3"
         if target.exists() and not args.force:

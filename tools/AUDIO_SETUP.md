@@ -29,7 +29,11 @@ python3 tools/generate_audio_elevenlabs.py tools/items.csv public/audio         
   `--force` regenerates.
 - Every clip is logged in `public/audio/audio_log.csv` (id, text, model, voice).
 - If a word is mispronounced, put a respelling in the item's `say_as` column and
-  regenerate just that id with `--only <id> --force`.
+  regenerate just that id with `--only <id> --force`. A whole id matches only
+  that item (`--only k-to` won't also make `k-toku`); anything else is a prefix
+  (`--only mp-`, `--only s-1.3-`). `--only` can be given more than once.
+- After a batch, run `npm run import-content` so the app sees the new clips, then
+  open **Audio check** in the app to listen and approve them.
 - Model: `eleven_v3` by default (it lists Māori). Override with `ELEVENLABS_MODEL`.
 - To voice a second speaker, run again with `ELEVENLABS_VOICE_ID` set to the Wahine
   voice and a different output folder.

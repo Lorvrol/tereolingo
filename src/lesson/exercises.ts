@@ -37,6 +37,8 @@ export interface MatchPair {
   id: string
   maori: string
   english: string
+  /** Played when the te reo card is tapped, if the clip is approved. */
+  audio: string | null
 }
 
 export interface MatchPairsExercise extends ExerciseBase {
@@ -405,7 +407,12 @@ export function buildMatchPairs(ctx: LessonContext, kupuIds: string[], key?: str
     if (chosen.length >= pairCount(ctx)) break
     if (!chosen.includes(k) && !clashes(k)) chosen.push(k)
   }
-  const pairs = shuffle(chosen, ctx.rng).map((k) => ({ id: k.id, maori: k.maori, english: k.english }))
+  const pairs = shuffle(chosen, ctx.rng).map((k) => ({
+    id: k.id,
+    maori: k.maori,
+    english: k.english,
+    audio: k.audio_ok ? k.audio : null,
+  }))
   return {
     kind: 'match-pairs',
     uid: ctx.nextUid('match-pairs'),

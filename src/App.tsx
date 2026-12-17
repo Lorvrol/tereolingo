@@ -1,7 +1,9 @@
-// Home for milestone 2: start the hard-wired lesson 1.3.1, see the imported content,
-// and try the answer checker. The home path replaces this in milestone 5.
+// Home for milestone 3: start the hard-wired lesson 1.3.1, check the audio, see the
+// imported content and try the answer checker. The home path replaces this in milestone 5.
 
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { AudioCheck } from './audio/AudioCheck.tsx'
+import { audioCounts } from './audio/clips.ts'
 import { loadContent } from './content/load.ts'
 import { LIVE_STATUSES, type ContentFiles, type Sentence } from './content/types.ts'
 import { createChecker, type Checker, type CheckResult, type Lang } from './lib/checker.ts'
@@ -14,7 +16,7 @@ const TRY_LESSON = '1.3.1'
 export default function App() {
   const [content, setContent] = useState<ContentFiles | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
-  const [inLesson, setInLesson] = useState(false)
+  const [view, setView] = useState<'home' | 'lesson' | 'audio'>('home')
 
   useEffect(() => {
     loadContent().then(setContent, (e: unknown) => setLoadError(String(e)))
@@ -30,29 +32,49 @@ export default function App() {
     [content],
   )
 
-  if (content && check && inLesson) {
-    return (
-      <LessonPlayer content={content} check={check} lessonId={TRY_LESSON} plan={LESSON_1_3_1} onExit={() => setInLesson(false)} />
-    )
+  const home = () => setView('home')
+  if (content && check && view === 'lesson') {
+    return <LessonPlayer content={content} check={check} lessonId={TRY_LESSON} plan={LESSON_1_3_1} onExit={home} />
   }
+  if (content && view === 'audio') return <AudioCheck content={content} onBack={home} />
 
   return (
     <main className="page">
       <header className="masthead">
-        <p className="eyebrow">Milestone 2</p>
+        <p className="eyebrow">Milestone 3</p>
         <h1>Te Reo Lingo</h1>
-        <p className="muted">The lesson player, with lesson {TRY_LESSON} to try. Audio arrives in milestone 3.</p>
+        <p className="muted">The lesson player with lesson {TRY_LESSON}, and audio once clips are made and approved.</p>
       </header>
       {loadError && <p className="error-text">{loadError}</p>}
       {!content && !loadError && <p className="muted">Loading content…</p>}
       {content && check && (
         <>
-          <TryLesson content={content} onStart={() => setInLesson(true)} />
+          <TryLesson content={content} onStart={() => setView('lesson')} />
+          <AudioCard content={content} onOpen={() => setView('audio')} />
           <ContentSummary content={content} />
           <CheckerTryout content={content} check={check} />
         </>
       )}
     </main>
+  )
+}
+
+function AudioCard({ content, onOpen }: { content: ContentFiles; onOpen: () => void }) {
+  const { present, approved } = audioCounts(content)
+  const waiting = present - approved
+  return (
+    <section className="card lesson-card" aria-labelledby="audio-heading">
+      <p className="eyebrow">Audio</p>
+      <h2 id="audio-heading">Audio check</h2>
+      <p className="muted">
+        {present === 0
+          ? 'No clips yet. Lessons use read and pick until clips are made and approved.'
+          : `${approved} of ${present} clips approved${waiting ? `; ${waiting} waiting for a listen` : ''}.`}
+      </p>
+      <button type="button" className="secondary" onClick={onOpen}>
+        {present === 0 ? 'How to make clips' : 'Listen and check'}
+      </button>
+    </section>
   )
 }
 

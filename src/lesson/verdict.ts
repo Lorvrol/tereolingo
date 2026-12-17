@@ -27,6 +27,8 @@ export interface Feedback {
   pairs?: { maori: string; english: string }[]
   /** The item a "Report a problem" refers to. */
   reportId: string
+  /** The answer's clip, when its audio is approved. */
+  audio?: string
 }
 
 export interface Verdict {
@@ -58,6 +60,7 @@ export function teReoVerdict(result: CheckResult, sentence: Sentence): Verdict {
       meaning: { text: sentence.english, lang: 'en' },
       note: sentence.note,
       reportId: sentence.id,
+      audio: playable(sentence),
     },
   }
 }
@@ -73,6 +76,12 @@ export function meaningVerdict(right: boolean, sentence: Sentence): Verdict {
       meaning: { text: sentence.maori, lang: 'mi' },
       note: sentence.note,
       reportId: sentence.id,
+      audio: playable(sentence),
     },
   }
+}
+
+/** An item's clip, if it may be played (Exercise Spec, Audio rule 5). */
+export function playable(item: { audio: string; audio_ok: boolean }): string | undefined {
+  return item.audio_ok ? item.audio : undefined
 }

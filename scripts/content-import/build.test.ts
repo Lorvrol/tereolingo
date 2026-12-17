@@ -2,7 +2,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import readXlsxFile from 'read-excel-file/node'
 import { describe, expect, it } from 'vitest'
-import { buildContent, type Cell, type Sheet } from './build.ts'
+import { buildContent, type AudioInventory, type Cell, type Sheet } from './build.ts'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
@@ -57,11 +57,11 @@ function workbook(): Record<string, Cell[][]> {
   }
 }
 
-function build(edit?: (wb: Record<string, Cell[][]>) => void) {
+function build(edit?: (wb: Record<string, Cell[][]>) => void, audio?: AudioInventory) {
   const wb = workbook()
   edit?.(wb)
   const sheets: Sheet[] = Object.entries(wb).map(([name, rows]) => ({ name, rows }))
-  return buildContent(sheets)
+  return buildContent(sheets, audio)
 }
 
 const messages = (issues: { message: string }[]) => issues.map((i) => i.message).join('\n')
@@ -80,7 +80,8 @@ describe('buildContent: a valid workbook', () => {
     expect(s.alternatives).toEqual(['Nō Tāmaki Makaurau au.'])
     expect(s.chunks).toEqual(['Tāmaki Makaurau'])
     expect(s.status).toBe('draft')
-    expect(s.audio_ok).toBe(true)
+    // Marked Audio OK in the sheet, but there's no clip yet, so it doesn't play.
+    expect(s.audio_ok).toBe(false)
     expect(s.audio).toBe('audio/s-1.4-002.mp3')
     const t = content.sentences.find((x) => x.id === 's-1.2-004')!
     expect(t.english_alternatives).toEqual(['Hello.', 'Thank you.'])
@@ -233,6 +234,82 @@ describe('buildContent: errors fail the import with a row number', () => {
       wb['Sets and lists'][8][1] = 'ahau = au · tēnā koe = kia ora'
     })
     expect(messages(errors)).toContain('Equivalence "tēnā koe" should be a single word')
+  })
+})
+
+describe('buildContent: audio files', () => {
+  const log = (id: string, spoken_text: string, audio_source = 'elevenlabs') => ({ id, spoken_text, audio_source })
+  // In the workbook, s-1.2-004 is not Audio OK and s-1.4-002 is.
+
+  it('with no audio, nothing plays', () => {
+    const { content } = build()
+    expect(content.sentences.every((s) => !s.has_audio && !s.audio_ok)).toBe(true)
+  })
+
+  it('a clip that is present but not yet approved is waiting for a listen', () => {
+    const { content, warnings } = build(undefined, {
+      files: new Set(['s-1.2-004.mp3']),
+      log: [log('s-1.2-004', 'Tēnā koe.')],
+    })
+    const s = content.sentences.find((x) => x.id === 's-1.2-004')!
+    expect(s).toMatchObject({ has_audio: true, audio_ok: false, audio_source: 'elevenlabs' })
+    expect(messages(warnings)).not.toContain('s-1.2-004')
+  })
+
+  it('a present, approved clip plays', () => {
+    const { content } = build(undefined, {
+      files: new Set(['s-1.4-002.mp3']),
+      log: [log('s-1.4-002', 'Nō Tāmaki Makaurau ahau.')],
+    })
+    expect(content.sentences.find((x) => x.id === 's-1.4-002')).toMatchObject({ has_audio: true, audio_ok: true })
+  })
+
+  it('an approved clip whose file is missing does not play', () => {
+    const { content, warnings } = build()
+    expect(content.sentences.find((x) => x.id === 's-1.4-002')!.audio_ok).toBe(false)
+    expect(messages(warnings)).toContain('s-1.4-002 is marked Audio OK, but public/audio/s-1.4-002.mp3 is missing')
+  })
+
+  it('a clip made before the text changed is out of date', () => {
+    const { content, warnings } = build(undefined, {
+      files: new Set(['s-1.4-002.mp3']),
+      log: [log('s-1.4-002', 'Nō Tāmaki Makaurau au.')],
+    })
+    expect(content.sentences.find((x) => x.id === 's-1.4-002')).toMatchObject({ has_audio: false, audio_ok: false })
+    expect(messages(warnings)).toContain('Regenerate it with --only s-1.4-002 --force')
+  })
+
+  it('compares against say_as when there is one, and uses the latest log line', () => {
+    const { content } = build(
+      (wb) => {
+        wb.Sentences[0].push('Say as')
+        wb.Sentences[3].push('Nō Tāmaki Makaurau ahau')
+      },
+      {
+        files: new Set(['s-1.4-002.mp3']),
+        log: [log('s-1.4-002', 'Nō Tāmaki Makaurau ahau.'), log('s-1.4-002', 'Nō Tāmaki Makaurau ahau')],
+      },
+    )
+    expect(content.sentences.find((x) => x.id === 's-1.4-002')).toMatchObject({ say_as: 'Nō Tāmaki Makaurau ahau', audio_ok: true })
+  })
+
+  it('a file with no log line plays, with its source unknown', () => {
+    const { content, warnings } = build(undefined, { files: new Set(['s-1.4-002.mp3']), log: [] })
+    expect(content.sentences.find((x) => x.id === 's-1.4-002')).toMatchObject({ audio_ok: true, audio_source: null })
+    expect(messages(warnings)).toContain('has no line in audio_log.csv')
+  })
+
+  it('a minimal pair needs both clips', () => {
+    const approve = (wb: Record<string, Cell[][]>) => {
+      wb['Minimal pairs'][1][8] = true
+    }
+    const one = build(approve, { files: new Set(['mp-1-short.mp3']), log: [log('mp-1-short', 'kaka')] })
+    expect(one.content.minimal_pairs[0]).toMatchObject({ audio_ok: false, short: { has_audio: true }, long: { has_audio: false } })
+    const both = build(approve, {
+      files: new Set(['mp-1-short.mp3', 'mp-1-long.mp3']),
+      log: [log('mp-1-short', 'kaka'), log('mp-1-long', 'kākā')],
+    })
+    expect(both.content.minimal_pairs[0].audio_ok).toBe(true)
   })
 })
 
