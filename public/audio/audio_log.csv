@@ -1,0 +1,13 @@
+id,spoken_text,audio_source,model,voice_id,file
+mp-1-short,kaka,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-1-short.mp3
+mp-1-long,kākā,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-1-long.mp3
+mp-2-short,keke,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-2-short.mp3
+mp-2-long,kēkē,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-2-long.mp3
+mp-3-short,wahine,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-3-short.mp3
+mp-3-long,wāhine,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-3-long.mp3
+mp-4-short,tangata,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-4-short.mp3
+mp-4-long,tāngata,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-4-long.mp3
+mp-5-short,papa,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-5-short.mp3
+mp-5-long,pāpā,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-5-long.mp3
+mp-6-short,mana,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-6-short.mp3
+mp-6-long,māna,elevenlabs,eleven_v3,3ze1IEpE11guyLxCAShw,mp-6-long.mp3

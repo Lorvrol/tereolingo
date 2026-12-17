@@ -8,8 +8,8 @@
       "english": "dress, garment",
       "say_as": null,
       "audio": "audio/mp-1-short.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "long": {
       "id": "mp-1-long",
@@ -17,8 +17,8 @@
       "english": "native forest parrot",
       "say_as": null,
       "audio": "audio/mp-1-long.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "status": "reviewed",
     "audio_ok": false
@@ -32,8 +32,8 @@
       "english": "cake",
       "say_as": null,
       "audio": "audio/mp-2-short.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "long": {
       "id": "mp-2-long",
@@ -41,8 +41,8 @@
       "english": "armpit",
       "say_as": null,
       "audio": "audio/mp-2-long.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "status": "reviewed",
     "audio_ok": false
@@ -56,8 +56,8 @@
       "english": "woman",
       "say_as": null,
       "audio": "audio/mp-3-short.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "long": {
       "id": "mp-3-long",
@@ -65,8 +65,8 @@
       "english": "women",
       "say_as": null,
       "audio": "audio/mp-3-long.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "status": "reviewed",
     "audio_ok": false
@@ -80,8 +80,8 @@
       "english": "person",
       "say_as": null,
       "audio": "audio/mp-4-short.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "long": {
       "id": "mp-4-long",
@@ -89,8 +89,8 @@
       "english": "people",
       "say_as": null,
       "audio": "audio/mp-4-long.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "status": "reviewed",
     "audio_ok": false
@@ -104,8 +104,8 @@
       "english": "board, flat surface",
       "say_as": null,
       "audio": "audio/mp-5-short.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "long": {
       "id": "mp-5-long",
@@ -113,8 +113,8 @@
       "english": "dad, father",
       "say_as": null,
       "audio": "audio/mp-5-long.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "status": "reviewed",
     "audio_ok": false
@@ -128,8 +128,8 @@
       "english": "authority, prestige",
       "say_as": null,
       "audio": "audio/mp-6-short.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "long": {
       "id": "mp-6-long",
@@ -137,8 +137,8 @@
       "english": "for him or her",
       "say_as": null,
       "audio": "audio/mp-6-long.mp3",
-      "audio_source": null,
-      "has_audio": false
+      "audio_source": "elevenlabs",
+      "has_audio": true
     },
     "status": "reviewed",
     "audio_ok": false
