@@ -34,6 +34,10 @@ python3 tools/generate_audio_elevenlabs.py tools/items.csv public/audio         
   (`--only mp-`, `--only s-1.3-`). `--only` can be given more than once.
 - After a batch, run `npm run import-content` so the app sees the new clips, then
   open **Audio check** in the app to listen and approve them.
+- The script sends each text with a capital first letter and closing punctuation
+  (`kōrua` goes as `Kōrua.`): eleven_v4 spells some lower-case words out letter by
+  letter. The words never change, and the log keeps the text as written. `ōku` was
+  still spelled out, so its clip was made from `Ōku!`; a Say as respelling would replace it.
 - Model: `eleven_v4` by default: it lists Māori and accepts `language_code=mi`. `eleven_v3`
   does neither (it read the minimal pairs like English). Override with `ELEVENLABS_MODEL`.
 - To voice a second speaker, run again with `ELEVENLABS_VOICE_ID` set to the Wahine

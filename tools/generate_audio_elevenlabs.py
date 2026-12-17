@@ -45,6 +45,21 @@ def load_dotenv(path: Path) -> None:
         os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
+def as_prompt(text: str) -> str:
+    """The text as the voice gets it: a capital first letter and closing punctuation.
+
+    eleven_v4 spells some lower-case single words out letter by letter (kōrua came out
+    as "K-O-R-U-A"); "Kōrua." is read as a word. The words themselves never change,
+    and the log keeps the text as written.
+    """
+    text = text.strip()
+    if text[:1].islower():
+        text = text[:1].upper() + text[1:]
+    if text and text[-1] not in ".?!…":
+        text += "."
+    return text
+
+
 def tts(base_url, api_key, voice_id, model, text, language_code):
     """Return MP3 bytes for one piece of text. Raises urllib.error.HTTPError on failure."""
     body = {"text": text, "model_id": model}
@@ -122,7 +137,7 @@ def main() -> int:
         for item_id, spoken, target in todo:
             for attempt in range(6):
                 try:
-                    audio = tts(base_url, api_key, voice_id, model, spoken, language_code)
+                    audio = tts(base_url, api_key, voice_id, model, as_prompt(spoken), language_code)
                     break
                 except urllib.error.HTTPError as err:
                     detail = err.read().decode("utf-8", "replace")
